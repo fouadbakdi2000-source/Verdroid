@@ -340,7 +340,7 @@
     <string name="termux_storage_note">For selenium_* and your scrapers to save into Documents/Verdroid/Output, run this once in Termux and allow storage:</string>
     <string name="n_of_installed">%1$d of %2$d installed</string>
     <!-- providers -->
-    <string name="llm_providers">LLM providers</string>
+    <string name="llm_providers">مزودو نماذج اللغة</string>
     <string name="pick_provider_hint">Pick a provider to set it up. Models you add show up in Model priority, which decides the order Verdroid tries them in.</string>
     <string name="provider_openrouter">OpenRouter</string>
     <string name="provider_kilo">Kilo</string>

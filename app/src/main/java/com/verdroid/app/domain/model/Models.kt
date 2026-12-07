@@ -153,10 +153,10 @@ data class ApiKey(
 data class LimitSettings(
     val requestsPerMinute: Int = 50,
     val requestsPerDay: Int = 1000,
-    val modelCooldownSeconds: Int = 60,
+    val modelCooldownSeconds: Int = 2,
     val lowQuotaThreshold: Int = 100,
-    val contextBudgetTokens: Int = 262_000,
-    val maxSteps: Int = 25,
+    val contextBudgetTokens: Int = 5_000_000,
+    val maxSteps: Int = 5000,
 )
 
 data class QuotaInfo(

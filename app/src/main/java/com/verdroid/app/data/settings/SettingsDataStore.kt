@@ -105,8 +105,8 @@ class SettingsDataStoreRepository @Inject constructor(
             it[SettingsKeys.RPD] = n.requestsPerDay.coerceIn(1, 1_000_000)
             it[SettingsKeys.COOLDOWN] = n.modelCooldownSeconds.coerceIn(1, 86_400)
             it[SettingsKeys.LOW_QUOTA] = n.lowQuotaThreshold.coerceIn(0, 1_000_000)
-            it[SettingsKeys.CONTEXT_BUDGET] = n.contextBudgetTokens.coerceIn(2_000, 1_000_000)
-            it[SettingsKeys.MAX_STEPS] = n.maxSteps.coerceIn(1, 200)
+            it[SettingsKeys.CONTEXT_BUDGET] = n.contextBudgetTokens.coerceIn(2_000, 5_000_000)
+            it[SettingsKeys.MAX_STEPS] = n.maxSteps.coerceIn(1, 5000)
         }
     }
 }
