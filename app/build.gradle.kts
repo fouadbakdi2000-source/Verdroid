@@ -38,7 +38,7 @@ android {
     buildToolsVersion = "35.0.0"
 
     defaultConfig {
-        applicationId = "com.verdroid.app"
+        applicationId = "com.verdroid.app.ar"
         minSdk = 30
         targetSdk = 35
         versionCode = 133
